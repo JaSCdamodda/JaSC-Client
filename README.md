@@ -8,7 +8,7 @@
 
 <p align="center">
   Join our <a href="https://discord.gg/jasc">Discord</a>!
-  Download <a href="https://github.com/JaSCdamodda/GTAG-Mods/releases/latest">Latest Release</a>!
+  Download <a href="https://github.com/JaSCdamodda/JaSC-Client/releases/latest">Latest Release</a>!
 </p>
 
 ---
@@ -45,7 +45,7 @@ Please be patient with us, and join [our server](https://discord.gg/jasc) to kee
 
   [Lightning Launcher](https://github.com/threethan/LightningLauncher/releases/download/10.0.1/LightningLauncher.apk)
 
-  [Modded APK](https://github.com/JaSCdamodda/GTAG-Mods/releases/latest)
+  [Modded APK](https://github.com/JaSCdamodda/JaSC-Client/releases/latest)
 </details>
 
 <details>
@@ -104,7 +104,7 @@ Please be patient with us, and join [our server](https://discord.gg/jasc) to kee
 > A community driven mod menu for Gorilla Tag with over 100+ mods
 >
 > Copyright (C) 2026 JaSC Client
-> https://github.com/JaSCdamodda/GTAG-Mod
+> https://github.com/JaSCdamodda/JaSC-Client
 > 
 > This program is free software: you can redistribute it
 > it under the terms of the GNU General Public License as published by
