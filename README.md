@@ -7,6 +7,7 @@
 
 <p align="center">
   Join our <a href="https://discord.gg/jasc">Discord</a>!
+	<br>
   Download <a href="https://github.com/JaSCdamodda/GTAG-Mods/releases/latest">Latest Release</a>!
 </p>
 
