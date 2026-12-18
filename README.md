@@ -1,5 +1,6 @@
 <p align="center">
-  <a href="#"><img src="Resources/Github/icon.png" width="130"></a><a href="#"><img src="Resources/Github/title.png" width="500"></a>
+  <a href="#"><img src="Resources/Github/icon.png" width="130"></a>
+	<a href="#"><img src="Resources/Github/title.png" width="500"></a>
 </p>
 
 ---
