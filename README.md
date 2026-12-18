@@ -1,5 +1,6 @@
 <p align="center">
   <a href="#"><img src="Resources/Github/icon.png" width="130"></a>
+	<br>
 	<a href="#"><img src="Resources/Github/title.png" width="500"></a>
 </p>
 
@@ -7,7 +8,6 @@
 
 <p align="center">
   Join our <a href="https://discord.gg/jasc">Discord</a>!
-	<br>
   Download <a href="https://github.com/JaSCdamodda/GTAG-Mods/releases/latest">Latest Release</a>!
 </p>
 
